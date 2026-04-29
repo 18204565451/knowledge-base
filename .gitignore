@@ -1,0 +1,43 @@
+# Build
+build/
+cmake-build-*/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj*
+CMakeSettings.json
+
+# Compiled
+*.obj
+*.o
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Binaries
+*.exe
+*.dll
+
+# Qt generated
+moc_*
+ui_*
+qrc_*
+*.qm
+
+# 3rd party downloads
+3rdparty/sqlite3/sqlite-amalgamation-*/
+3rdparty/sqlite3/*.zip
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temp
+*.log
+*.tmp

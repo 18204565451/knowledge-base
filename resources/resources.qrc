@@ -1,0 +1,12 @@
+<RCC>
+    <qresource prefix="/">
+        <file>styles.qss</file>
+        <file>icons/category.svg</file>
+        <file>icons/document.svg</file>
+        <file>icons/search.svg</file>
+        <file>icons/import.svg</file>
+        <file>icons/delete.svg</file>
+        <file>icons/edit.svg</file>
+        <file>icons/add.svg</file>
+    </qresource>
+</RCC>
